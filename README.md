@@ -1,3 +1,11 @@
+# MindPilot · Reproduction notes
+
+This repository documents my reproduction of [ncclab-sustech/MindPilot](https://github.com/ncclab-sustech/MindPilot). For the original research, authors and citation, see the [ICLR paper](https://openreview.net/forum?id=7jdmXx869Q). The project description and release notes below are from the upstream team.
+
+**中文复现入口** · [复现指南与结果](guide.md)梳理了交互式搜索、启发式生成和代理模型引导。开始运行前可先看[实验脚本](experiments/)和[路径配置逻辑](mindpilot_paths.py)，确认数据、权重和输出目录适合自己的机器。
+
+---
+
 <div align="center">
 
 <h1>MindPilot</h1>
